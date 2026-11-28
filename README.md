@@ -3,8 +3,8 @@
 Aplikasi *mobile* Flutter berbasis *e-commerce* dan profil mahasiswa yang dikembangkan dengan tema warna biru kustom serta arsitektur kode modular.
 
 ## Identitas Mahasiswa
-- **Nama:** Mohamad Arief Rifansyah
-- **NIM:** 20240040194 
+- **Nama:** Fauzan Nurpadilah
+- **NIM:** 20240040041
 - **Program Studi:** Teknik Informatika - TI24B
 - **Universitas:** Universitas Nusa Putra
 
